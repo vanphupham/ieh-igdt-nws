@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "IGDT-NWS scheduling of an integrated energy hub"
+type: software
+authors:
+  - {family-names: Phu, given-names: Pham Van}
+preferred-citation:
+  type: article
+  title: "An IGDT approach for the multi-objective framework of integrated energy hub with renewable energy sources, hybrid energy storage systems, and biomass-to-hydrogen technology"
+  authors:
+    - {family-names: Phu, given-names: Pham Van}
+    - {family-names: Huy, given-names: Truong Hoang Bao}
+    - {family-names: Park, given-names: Seongkeun}
+    - {family-names: Kim, given-names: Daehee}
+  journal: "Journal of Energy Storage"
+  volume: 89
+  start: 111488
+  year: 2024
+  doi: 10.1016/j.est.2024.111488
